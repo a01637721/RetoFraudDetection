@@ -1,0 +1,6 @@
+Umbral: 0.5155
+Recall objetivo: 0.80
+ROC-AUC: 0.9423
+PR AUC: 0.6368
+Balanced Accuracy: 0.8581
+MCC: 0.4604
